@@ -1,8 +1,8 @@
-# MonStar 플레이 프로토타입
+# 별밥친구 StarBap Friends
 
 보호자가 준 별을 먹여 동물 친구를 키우는 다마고치형 3D 게임 프로토타입입니다.
 
-- 플레이: https://codebee-kr.github.io/MonStar_play/
+- 플레이: https://codebee.kr/MonStar_play/
 - 동물 20마리 중 하나를 골라 이름을 짓고, 미션을 해내면 보호자가 PIN으로 확인해 별을 줍니다.
 - 별을 먹으면 아기에서 어른까지 10단계로 자랍니다.
 - 진행 기록은 이 브라우저에만 저장됩니다.
